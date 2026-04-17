@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gcc:*)",
+      "Bash(./test_host:*)",
+      "Bash(size test_host)",
+      "Bash(size cleanliness_detector.o)",
+      "Bash(pkg-config --exists opencv4)",
+      "Bash(pkg-config --exists opencv)",
+      "Bash(v4l2-ctl --device=/dev/video0 --list-formats-ext)",
+      "Bash(v4l2-ctl --device=/dev/video0 --info)",
+      "Bash(python3 -c \"import cv2; print\\(cv2.__version__\\)\")",
+      "Bash(timeout 5 ./test_webcam)",
+      "Bash(pkg-config --exists sdl2)",
+      "Bash(ffplay -version)",
+      "Bash(pkg-config --cflags --libs sdl2)"
+    ]
+  }
+}
