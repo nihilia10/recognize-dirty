@@ -1,9 +1,0 @@
-[2026-04-17 00:51:24.497] [INFO] Test Explorer found
-[2026-04-17 00:51:24.498] [INFO] Creating adapter for /home/leo/VALIANT/cv
-[2026-04-17 00:51:24.498] [INFO] Registering adapter for /home/leo/VALIANT/cv
-[2026-04-17 00:51:24.501] [INFO] Loading test files of /home/leo/VALIANT/cv
-[2026-04-17 00:51:24.505] [INFO] Initialization finished
-[2026-04-17 00:51:24.762] [INFO] Configuration changed
-[2026-04-17 00:51:24.849] [INFO] Adapter disabled for this folder, loading cancelled
-[2026-04-17 00:55:42.837] [INFO] Configuration changed
-[2026-04-17 01:00:41.118] [INFO] Configuration changed
