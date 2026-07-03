@@ -1,1 +1,7 @@
 diag.txt
+*.jpg
+*.png
+*.pgm
+*.jpeg
+*.HEIC
+env*
